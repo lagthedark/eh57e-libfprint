@@ -13,6 +13,9 @@ feature.** The sensor just sends an image over USB — there is no match-on-chip
 and no liveness detection — so it is in the same class as Windows Hello, not a
 lock. Keep your password as fallback, always.
 
+> [!NOTE]
+> A more advanced implementation of this sensor is [ApexMene/egistec-eh57e-linux](https://github.com/ApexMene/egistec-eh57e-linux): a working libfprint driver that enrolls, verifies, and authenticates through PAM. It uses the matcher from this project with its own image acquisition.
+
 ## What it actually is
 
 EH57E frames are 70×57 pixels and carry no NBIS minutiae, so libfprint's normal

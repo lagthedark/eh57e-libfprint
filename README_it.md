@@ -14,6 +14,9 @@ limita a inviare un'immagine su USB — niente match-on-chip e niente rilevament
 di vitalità — quindi è della stessa categoria di Windows Hello, non di un
 lucchetto. Tieni sempre la password come fallback.
 
+> [!NOTE]
+> Un'implementazione più avanti di questo sensore è [ApexMene/egistec-eh57e-linux](https://github.com/ApexMene/egistec-eh57e-linux): un driver libfprint funzionante che registra, verifica e autentica via PAM. Usa il matcher di questo progetto con la propria acquisizione delle immagini.
+
 ## Che cos'è davvero
 
 I frame dell'EH57E sono 70×57 pixel e non contengono minuzie NBIS, quindi il
